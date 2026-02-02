@@ -174,7 +174,7 @@
         day = hour * 24;
 
     // Set target date 
-    const targetDate = "10/13/2025";
+    const targetDate = "02/20/2026";
     const countDown = new Date(targetDate).getTime();
 
     const x = setInterval(function () {
